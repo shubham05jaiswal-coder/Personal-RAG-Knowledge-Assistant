@@ -129,6 +129,15 @@ Personal-RAG-Knowledge-Assistant/
 ├── run_frontend.bat
 └── ui.py
 ```
+## To run it on your PC
+git clone https://github.com/shubham05jaiswal-coder/Personal-RAG-Knowledge-Assistant.git
+cd Personal-RAG-Knowledge-Assistant
+
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt
+Copy-Item .env.example .env
 
 ## License
 
